@@ -1,0 +1,4 @@
+features:
+  enable_bedrock: true
+  enable_streaming_chat: true
+  enable_advanced_correlation: true

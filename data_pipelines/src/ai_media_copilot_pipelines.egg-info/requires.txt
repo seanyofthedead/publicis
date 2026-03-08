@@ -1,0 +1,9 @@
+pydantic>=2.11.0
+pydantic-settings>=2.10.0
+requests>=2.32.0
+boto3>=1.35.0
+kaggle>=1.6.17
+
+[dev]
+pytest>=8.4.0
+ruff>=0.12.0

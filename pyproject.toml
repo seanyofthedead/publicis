@@ -1,0 +1,16 @@
+[project]
+name = "ai-media-strategy-copilot"
+version = "0.1.0"
+description = "Production architecture for media strategy copilot"
+requires-python = ">=3.11"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

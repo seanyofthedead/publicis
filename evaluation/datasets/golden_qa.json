@@ -1,0 +1,6 @@
+[
+  {
+    "question": "What explains the ROAS decline this week?",
+    "expected_answer_traits": ["citations", "actionable recommendation", "campaign metric context"]
+  }
+]

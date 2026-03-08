@@ -1,0 +1,12 @@
+name: CD Frontend
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder frontend deploy
+        run: echo "Amplify handles deploy from GitHub branch."

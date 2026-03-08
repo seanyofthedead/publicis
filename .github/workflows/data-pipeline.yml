@@ -1,0 +1,20 @@
+name: Data Pipelines
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  run-pipelines:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pipeline smoke check
+        run: |
+          cd data_pipelines
+          pip install -e .
+          python -m src.handlers.kaggle_handler
